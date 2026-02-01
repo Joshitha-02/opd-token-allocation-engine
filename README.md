@@ -18,14 +18,12 @@ no-shows, and emergency overrides.
 4. Online Booking
 5. Walk-in
 
-Lower number indicates higher priority.
-
 ---
 
 ## Slot Rules
 - Each time slot has a hard capacity limit
 - Emergency tokens can override slot capacity
-- Cancelled or no-show tokens free up capacity
+- Cancelled tokens free up capacity
 
 ---
 
@@ -52,14 +50,14 @@ Lower number indicates higher priority.
 - Slot full
 - Emergency insertion
 - Token cancellation
-- No-shows (treated as cancellation)
+- No-shows treated as cancellation
 
 ---
 
 ## Assumptions
-- In-memory data storage used for simplicity
-- Authentication and persistence not included
-- Focus is on allocation logic and clarity
+- In-memory storage used
+- No authentication implemented
+- Focus on allocation logic clarity
 
 ---
 
